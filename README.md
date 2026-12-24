@@ -1,6 +1,8 @@
 digital sales @ github
 
-![IMG_6811](https://github.com/user-attachments/assets/0cd5e4bd-e37f-4d41-91f4-e2325abe428e)
+sf, ca 
+
+porsche 996 / 964 enthusiast
 <!--
 **donovanborje/donovanborje** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
